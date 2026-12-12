@@ -1,0 +1,57 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Herramientas
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Archivos temporales
+*.tmp
+*.bak
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Configuración local
+.env
+.env.*
+!.env.example
+
+# Material de referencia pendiente de revision
+referencia_original/
+Skyfield_examples/
+
+# Datasets grandes pendientes de revision
+/results/astrocast_historico_inferido_15s.csv
+/results/astrocast_referencia_documentada_15s.csv
+
+
+# Versiones anteriores de modelos
+/results/ml/modelos/
+/results/ml/modelos_h30/
+
+# Versiones anteriores de secuencias
+/results/ml/secuencias/
+/results/ml/secuencias_h30/
+/results/ml/secuencias_h30_revision/
+
+# Evaluaciones anteriores
+/results/ml/evaluacion_h30/
+
+# Features anteriores
+/results/ml/features/
+
+
+# Datos y scripts del trabajo original
+/BBDD/
+
