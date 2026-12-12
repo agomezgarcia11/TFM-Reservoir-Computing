@@ -148,19 +148,6 @@ El presente TFM amplía la comparación incorporando
 Echo State Networks y diferenciando escenarios
 según la información disponible para el predictor.
 
-## Licencias
-
-La memoria académica de este Trabajo Fin de Máster está sujeta a la licencia Creative Commons Reconocimiento-NoComercial-SinObraDerivada 3.0 España (CC BY-NC-ND 3.0 ES).
-
-La licencia aplicable al código fuente, los modelos entrenados y los conjuntos de datos se encuentra pendiente de revisión.
-
-Los materiales procedentes de trabajos anteriores conservan sus respectivos derechos y condiciones de utilización.
-
-
-
-
-
-
 ## Licencias y condiciones de uso
 
 Este repositorio forma parte del Trabajo Fin de Máster de
