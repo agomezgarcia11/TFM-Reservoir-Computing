@@ -150,11 +150,11 @@ según la información disponible para el predictor.
 
 ## Licencias
 
-Las condiciones de publicación del código y de
-los datos derivados están pendientes de revisión.
+La memoria académica de este Trabajo Fin de Máster está sujeta a la licencia Creative Commons Reconocimiento-NoComercial-SinObraDerivada 3.0 España (CC BY-NC-ND 3.0 ES).
 
-Los materiales originales de terceros no se
-redistribuyen en este repositorio.
+La licencia aplicable al código fuente, los modelos entrenados y los conjuntos de datos se encuentra pendiente de revisión.
+
+Los materiales procedentes de trabajos anteriores conservan sus respectivos derechos y condiciones de utilización.
 
 
 
